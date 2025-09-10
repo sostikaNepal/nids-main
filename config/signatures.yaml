@@ -1,0 +1,88 @@
+# Network Intrusion Detection System Signatures
+# This file contains signatures for detecting common network attacks
+
+# TCP Port Scan Signature
+- name: "TCP Port Scan"
+  description: "Detects TCP port scanning activity (SYN packets to multiple ports)"
+  rule:
+    protocol: "TCP"
+    flags:
+      SYN: true
+      ACK: false
+  detection_logic: "frequency" 
+  threshold: 5             # Alert if 5 or more matching packets in timeframe
+  timeframe: 10            # Timeframe in seconds
+  severity: "medium"
+
+# ICMP Flood Signature
+- name: "ICMP Flood"
+  description: "Detects ICMP flood attacks (ping flood)"
+  rule:
+    protocol: "ICMP"
+  detection_logic: "frequency"
+  threshold: 20           # Alert if 20 or more ICMP packets in timeframe
+  timeframe: 10           # Timeframe in seconds
+  severity: "medium"
+
+# SSH Brute Force Signature
+- name: "SSH Brute Force Attempt"
+  description: "Detects SSH brute force login attempts"
+  rule:
+    protocol: "TCP"
+    dst_port: 22
+  detection_logic: "frequency"
+  threshold: 5            # Alert if 5 or more SSH connection attempts in timeframe
+  timeframe: 60           # Timeframe in seconds (1 minute)
+  severity: "high"
+
+# HTTP Directory Traversal Signature
+- name: "HTTP Directory Traversal Attack"
+  description: "Detects HTTP directory traversal attempts with ../ patterns"
+  rule:
+    protocol: "TCP"
+    dst_port: 80
+  payload_pattern: "\\.\\./|%2e%2e%2f|%2e%2e/|%2e\\./|\\.\\.%2f|\\./\\./|//\\."
+  detection_logic: "pattern"
+  severity: "high"
+
+# DNS Amplification Signature
+- name: "DNS Amplification Attack"
+  description: "Detects possible DNS amplification attack (large DNS responses)"
+  rule:
+    protocol: "UDP"
+    src_port: 53
+  packet_size: 512        # Large DNS responses (over 512 bytes)
+  detection_logic: "threshold"
+  threshold: 10           # Alert if 10 or more large DNS responses in timeframe
+  timeframe: 30           # Timeframe in seconds
+  severity: "high"
+
+# ARP Spoofing Detection
+- name: "ARP Spoofing"
+  description: "Detects possible ARP spoofing attacks (multiple MAC addresses for one IP)"
+  rule:
+    protocol: "ARP"
+  detection_logic: "pattern"
+  severity: "high"
+  
+# FTP Brute Force Signature
+- name: "FTP Brute Force Attempt"
+  description: "Detects FTP brute force login attempts"
+  rule:
+    protocol: "TCP"
+    dst_port: 21
+  detection_logic: "frequency"
+  threshold: 5            # Alert if 5 or more FTP connection attempts in timeframe
+  timeframe: 60           # Timeframe in seconds (1 minute)
+  severity: "high"
+  
+# SMB Authentication Failure
+- name: "SMB Authentication Failure"
+  description: "Detects multiple SMB authentication failures"
+  rule:
+    protocol: "TCP"
+    dst_port: 445
+  detection_logic: "frequency"
+  threshold: 5
+  timeframe: 60
+  severity: "medium"

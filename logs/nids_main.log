@@ -1,0 +1,27 @@
+2025-04-11 13:29:23,822 - nids_main - INFO - [32mStarting Network Intrusion Detection System (NIDS)[0m
+2025-04-11 13:29:23,822 - nids_main - INFO - [32mInterface: default[0m
+2025-04-11 13:29:23,822 - nids_main - INFO - [32mFilter: none[0m
+2025-04-11 13:29:23,822 - nids_main - INFO - [32mStarting dashboard on http://127.0.0.1:5011[0m
+2025-04-11 13:29:24,827 - nids_main - INFO - [32mStarting packet capture...[0m
+2025-04-11 13:29:24,831 - nids_main - INFO - [32mNIDS shutdown complete[0m
+2025-04-11 13:30:17,659 - nids_main - INFO - [32mStarting Network Intrusion Detection System (NIDS)[0m
+2025-04-11 13:30:17,659 - nids_main - INFO - [32mInterface: default[0m
+2025-04-11 13:30:17,659 - nids_main - INFO - [32mFilter: none[0m
+2025-04-11 13:30:17,659 - nids_main - INFO - [32mStarting dashboard on http://127.0.0.1:5011[0m
+2025-04-11 13:30:18,664 - nids_main - INFO - [32mStarting packet capture...[0m
+2025-04-11 13:32:17,374 - nids_main - INFO - [32mShutdown signal received, stopping NIDS...[0m
+2025-04-11 13:32:17,375 - nids_main - INFO - [32mNIDS shutdown complete[0m
+2025-04-11 14:24:49,958 - nids_main - INFO - [32mStarting Network Intrusion Detection System (NIDS)[0m
+2025-04-11 14:24:49,958 - nids_main - INFO - [32mInterface: default[0m
+2025-04-11 14:24:49,958 - nids_main - INFO - [32mFilter: none[0m
+2025-04-11 14:24:49,958 - nids_main - INFO - [32mStarting dashboard on http://127.0.0.1:5011[0m
+2025-04-11 14:24:50,963 - nids_main - INFO - [32mStarting packet capture...[0m
+2025-04-11 14:29:32,567 - nids_main - INFO - [32mShutdown signal received, stopping NIDS...[0m
+2025-04-11 14:29:32,569 - nids_main - INFO - [32mNIDS shutdown complete[0m
+2025-04-11 14:38:12,668 - nids_main - INFO - [32mStarting Network Intrusion Detection System (NIDS)[0m
+2025-04-11 14:38:12,668 - nids_main - INFO - [32mInterface: default[0m
+2025-04-11 14:38:12,668 - nids_main - INFO - [32mFilter: none[0m
+2025-04-11 14:38:12,668 - nids_main - INFO - [32mStarting dashboard on http://127.0.0.1:5011[0m
+2025-04-11 14:38:13,670 - nids_main - INFO - [32mStarting packet capture...[0m
+2025-04-11 14:38:48,109 - nids_main - INFO - [32mShutdown signal received, stopping NIDS...[0m
+2025-04-11 14:38:48,109 - nids_main - INFO - [32mNIDS shutdown complete[0m
